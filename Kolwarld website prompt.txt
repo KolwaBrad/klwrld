@@ -1,0 +1,40 @@
+﻿Prompt
+I want to develop my personal website written in html, css and javascript. I have its design(only for the home page(in this folder) but from that, I need you to string in the same theme as the rest of the pages’ design). The website is a personal one. My actual name is Bradley Duncan Junior but my username on social media is kolwarld. The website colors are essentially black and white and shades of them like a bit of grey and adjusted opacity to maintain that white and black and greyscale motto. The design is still meant to bespoke, minimalistic but of a high end wealth class quality, work of art. It is a reflection of me. The website is about me and my art, I am a cinematographer and a photographer. I make art(by the videos and photographs I capture). I am inspired heavily by Kendricks Lamar's pgLang in terms of craft approach and want that to reflect on the website’s design approach. I need the website to be expounding me the artist as a person through my art rather than as a worker through my portfolio i. E like in the dashboard, rather than having a slot for the portfolio, have it as artist.
+
+
+
+
+My art to start off will have like 6 images(from pexels, links will be provided) and 6 videos(embedded through YouTube, links will be provided).
+
+
+Images
+https://images.pexels.com/photos/35232817/pexels-photo-35232817.jpeg
+https://images.pexels.com/photos/35232818/pexels-photo-35232818.jpeg
+https://images.pexels.com/photos/35232814/pexels-photo-35232814.jpeg
+https://images.pexels.com/photos/35232815/pexels-photo-35232815.jpeg
+https://images.pexels.com/photos/35232813/pexels-photo-35232813.jpeg
+https://images.pexels.com/photos/35233134/pexels-photo-35233134.jpeg
+
+
+
+
+
+
+
+
+Landscape videos
+https://youtu.be/XZ-AKCBRNng
+https://youtu.be/SnjmxiBkG3c
+https://youtu.be/84V94tkiVuU
+
+
+Portrait videos
+https://youtube.com/shorts/M65eDLW6jaw?feature=share
+https://youtube.com/shorts/R7gFQdjkQbs?feature=share
+https://youtube.com/shorts/s_Q1H5KDPAU?feature=share
+
+
+
+
+The website isn't large but still packed with creativity without chaos, white spaces properly executed. A few well executed paragraphs. A design splendor.
+Execute
